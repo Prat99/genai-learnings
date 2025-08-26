@@ -1,0 +1,11 @@
+// ignore node_modules
+node_modules
+
+// ignore qdrant storage
+rag/qdrant_storage
+rag/docker-compose.yml  
+rag/rag.md
+
+// ignore .env
+.env
+
